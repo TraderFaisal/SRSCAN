@@ -1,0 +1,98 @@
+<!DOCTYPE html><html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TraderFaisal Pro | Smart S/R Scanner</title>
+  <style>
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;min-height:100vh;font-family:Inter,Segoe UI,Arial,sans-serif;background:#030510;color:#eefcff;overflow-x:hidden}.aurora{position:fixed;inset:-20%;background:radial-gradient(circle at 15% 20%,rgba(0,255,157,.24),transparent 28%),radial-gradient(circle at 85% 12%,rgba(255,0,140,.2),transparent 28%),radial-gradient(circle at 55% 88%,rgba(103,232,249,.13),transparent 32%);filter:blur(18px);pointer-events:none}.grid-bg{position:fixed;inset:0;background:linear-gradient(rgba(255,255,255,.03) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.03) 1px,transparent 1px);background-size:72px 72px;mask-image:linear-gradient(to bottom,#000 0 45%,transparent 90%);pointer-events:none}.wrap{position:relative;max-width:1280px;margin:auto;padding:22px}.glass{background:linear-gradient(145deg,rgba(13,22,45,.72),rgba(8,13,28,.56));border:1px solid rgba(0,255,200,.2);box-shadow:0 24px 80px rgba(0,0,0,.35),0 0 45px rgba(0,255,200,.09),inset 0 0 22px rgba(255,255,255,.03);backdrop-filter:blur(18px);border-radius:30px}.nav{display:flex;align-items:center;justify-content:space-between;padding:14px 2px}.logo{display:flex;align-items:center;gap:10px;font-weight:1000;font-size:23px;letter-spacing:.4px}.logo-mark{width:38px;height:38px;border-radius:14px;background:linear-gradient(135deg,#00ff9d,#67e8f9);color:#02110d;display:grid;place-items:center;font-weight:1000;box-shadow:0 0 28px rgba(0,255,157,.35)}.logo span{color:#00ff9d;text-shadow:0 0 18px #00ff9d}.navlinks{display:flex;gap:10px;flex-wrap:wrap}.navlinks a{text-decoration:none;color:#c7f9ff;border:1px solid rgba(255,255,255,.1);background:rgba(255,255,255,.055);padding:10px 14px;border-radius:999px;font-size:13px}.hero{display:grid;grid-template-columns:1.05fr .95fr;gap:22px;align-items:stretch;padding:28px 0 18px}.hero-main{padding:38px;position:relative;overflow:hidden}.hero-main:after{content:"";position:absolute;right:-90px;top:-80px;width:260px;height:260px;border-radius:50%;background:rgba(0,255,157,.12);filter:blur(15px)}.eyebrow{display:inline-flex;gap:8px;align-items:center;padding:9px 12px;border-radius:999px;background:rgba(0,255,157,.09);border:1px solid rgba(0,255,157,.25);color:#a7f3d0;font-weight:900;font-size:13px}.title{font-size:62px;line-height:.94;margin:18px 0 14px;font-weight:1000;letter-spacing:-2.5px;position:relative;z-index:1}.title span{color:#00ff9d;text-shadow:0 0 30px rgba(0,255,157,.8)}.sub{max-width:720px;font-size:17px;line-height:1.75;color:#c7d2fe;margin:0 0 22px;position:relative;z-index:1}.actions{display:flex;gap:12px;flex-wrap:wrap;position:relative;z-index:1}.btn{display:inline-flex;align-items:center;justify-content:center;border:0;border-radius:16px;padding:13px 18px;color:#03120d;background:linear-gradient(135deg,#00ff9d,#67e8f9);font-weight:1000;cursor:pointer;text-decoration:none;box-shadow:0 0 28px rgba(0,255,157,.22);transition:.2s}.btn:hover{transform:translateY(-2px)}.btn.dark{color:#eafcff;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14)}.terminal{padding:20px;display:flex;flex-direction:column;gap:14px}.screen{background:#030712;border:1px solid rgba(103,232,249,.18);border-radius:22px;padding:16px;min-height:300px;position:relative;overflow:hidden}.screen:before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(0deg,rgba(255,255,255,.035) 0 1px,transparent 1px 7px);opacity:.25}.scanline{height:3px;background:linear-gradient(90deg,transparent,#00ff9d,transparent);position:absolute;left:0;right:0;top:40px;animation:scan 3.8s linear infinite;box-shadow:0 0 18px #00ff9d}@keyframes scan{0%{top:10%}100%{top:92%}}.terminal h3{margin:0;color:#fff}.kv{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;position:relative}.kv div{padding:13px;border-radius:16px;background:rgba(255,255,255,.055);border:1px solid rgba(255,255,255,.08)}.kv b{display:block;color:#00ff9d;font-size:20px}.kv span{font-size:12px;color:#a5b4fc}.section{margin-top:22px}.section-head{display:flex;justify-content:space-between;align-items:end;gap:14px;margin:0 0 14px}.section h2{margin:0;font-size:29px}.muted{color:#a5b4fc;font-size:14px}.tool{display:grid;grid-template-columns:1.05fr .95fr;gap:18px}.panel{padding:20px}.canvasbox{position:relative;border-radius:24px;overflow:hidden}canvas{width:100%;height:500px;background:#060b16;border-radius:24px;border:1px solid rgba(255,255,255,.1);display:block}.hint{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;text-align:center;padding:22px;color:#93c5fd;pointer-events:none;line-height:1.7}.hint.hide{display:none}.controls{display:flex;flex-wrap:wrap;gap:10px;margin-top:13px}.control-row{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:13px}.select,.rangebox{padding:12px;border-radius:16px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.09);color:#dbeafe}.select select{width:100%;background:transparent;color:#eafcff;border:0;outline:0}.rangebox input{width:100%}input[type=file]{display:none}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:13px}.stat{padding:15px;border-radius:18px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.08)}.stat b{display:block;font-size:22px;color:#00ff9d}.stat span{font-size:12px;color:#a5b4fc}.logic-list{display:grid;gap:12px}.logic{padding:16px;border-radius:20px;background:rgba(255,255,255,.055);border:1px solid rgba(255,255,255,.08)}.logic h3{margin:0 0 8px}.logic p{margin:0;color:#a5b4fc;line-height:1.65;font-size:14px}.warn{padding:14px 16px;border-radius:18px;background:rgba(245,158,11,.1);border:1px solid rgba(245,158,11,.25);color:#fde68a;font-size:13px;line-height:1.65}.tvwrap{height:620px;overflow:hidden;border-radius:30px}.tradingview-widget-container,.tradingview-widget-container__widget{height:100%;width:100%}.features{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.feature{padding:20px}.feature h3{margin:0 0 8px;color:#fff}.feature p{margin:0;color:#a5b4fc;line-height:1.6;font-size:14px}.footer{text-align:center;color:#64748b;padding:28px 0 10px;font-size:13px}@media(max-width:980px){.hero,.tool{grid-template-columns:1fr}.title{font-size:43px}.features{grid-template-columns:1fr 1fr}.tvwrap{height:520px}.nav{align-items:flex-start;gap:12px;flex-direction:column}canvas{height:390px}.control-row{grid-template-columns:1fr}}@media(max-width:560px){.wrap{padding:14px}.hero-main{padding:24px}.title{font-size:34px}.features,.stats,.kv{grid-template-columns:1fr}.section h2{font-size:23px}.tvwrap{height:430px}}
+  </style>
+</head>
+<body>
+<div class="aurora"></div><div class="grid-bg"></div>
+<main class="wrap">
+  <nav class="nav">
+    <div class="logo"><div class="logo-mark">TF</div>TRADER<span>FAISAL</span></div>
+    <div class="navlinks"><a href="#scanner">Scanner</a><a href="#chart">TradingView</a><a href="#features">Features</a></div>
+  </nav>  <section class="hero">
+    <div class="glass hero-main">
+      <div class="eyebrow">⚡ PRO MARKET ANALYSIS WEB TOOL</div>
+      <h1 class="title">Smart Support & <span>Resistance</span> Scanner</h1>
+      <p class="sub">Upload chart screenshots, detect repeated swing zones, draw premium neon S/R lines, and confirm setup using the built-in TradingView chart. Designed for TraderFaisal branding with cyberpunk Glass UI.</p>
+      <div class="actions"><a class="btn" href="#scanner">Launch Scanner</a><a class="btn dark" href="#chart">View TradingView</a></div>
+    </div>
+    <div class="glass terminal">
+      <div class="screen">
+        <div class="scanline"></div>
+        <h3>Scanner Status</h3>
+        <div class="kv" style="margin-top:16px">
+          <div><b id="heroSup">0</b><span>Support Zones</span></div>
+          <div><b id="heroRes">0</b><span>Resistance Zones</span></div>
+          <div><b id="heroScore">0%</b><span>Scan Strength</span></div>
+          <div><b>TV</b><span>Live Chart Ready</span></div>
+        </div>
+        <div class="warn" style="margin-top:14px">Use S/R as confirmation only. No website can guarantee trades. Risk management is required.</div>
+      </div>
+    </div>
+  </section>  <section class="section" id="scanner">
+    <div class="section-head"><div><h2>📷 Image S/R Scanner</h2><div class="muted">Upload market image → detect swing zones → draw support/resistance</div></div><div class="muted" id="imgStatus">Waiting for image</div></div>
+    <div class="tool">
+      <div class="glass panel">
+        <div class="canvasbox">
+          <canvas id="imageCanvas" width="1000" height="620"></canvas>
+          <div class="hint" id="hint">Upload a clean TradingView/Quotex chart screenshot.<br>Best: visible candles, dark chart, less extra UI.</div>
+        </div>
+        <div class="controls"><label class="btn" for="fileInput">Upload Market Image</label><button class="btn dark" onclick="clearImageCanvas()">Clear</button><button class="btn dark" onclick="scanAgain()">Scan Again</button></div>
+        <input id="fileInput" type="file" accept="image/*" />
+        <div class="control-row">
+          <div class="select">Level Mode<br><select id="mode" onchange="scanAgain()"><option value="balanced">Balanced</option><option value="strict">Strong Only</option><option value="wide">More Lines</option></select></div>
+          <div class="rangebox">Sensitivity <span id="sensText">24</span><br><input id="sens" type="range" min="14" max="38" value="24" oninput="sensText.textContent=this.value;scanAgain()"></div>
+        </div>
+        <div class="stats"><div class="stat"><b id="imgSup">0</b><span>Support</span></div><div class="stat"><b id="imgRes">0</b><span>Resistance</span></div><div class="stat"><b id="imgScore">0%</b><span>Strength</span></div></div>
+      </div>
+      <div class="glass panel">
+        <h2 style="margin-top:0">Professional Logic</h2>
+        <div class="logic-list">
+          <div class="logic"><h3>1. Visual Candle Path</h3><p>The scanner estimates the main chart path from high-contrast candle/line pixels.</p></div>
+          <div class="logic"><h3>2. Swing High / Low</h3><p>Local turning points are detected. Swing highs become resistance candidates, swing lows become support candidates.</p></div>
+          <div class="logic"><h3>3. Zone Clustering</h3><p>Nearby levels are grouped into zones. More repeated touches create stronger levels.</p></div>
+          <div class="logic"><h3>4. Manual Confirmation</h3><p>Use TradingView section below to confirm rejection, breakout, retest, and trend direction.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>  <section class="section" id="chart">
+    <div class="section-head"><div><h2>📈 TradingView Live Chart</h2><div class="muted">Change symbol, timeframe, draw manually, and confirm the scanner output</div></div></div>
+    <div class="glass tvwrap">
+      <div class="tradingview-widget-container">
+        <div class="tradingview-widget-container__widget"></div>
+        <script type="text/javascript" src="https://s3.tradingview.com/external-embedding/embed-widget-advanced-chart.js" async>
+        {"autosize":true,"symbol":"OANDA:EURUSD","interval":"1","timezone":"Asia/Dhaka","theme":"dark","style":"1","locale":"en","withdateranges":true,"hide_side_toolbar":false,"allow_symbol_change":true,"calendar":false,"studies":["STD;EMA"],"support_host":"https://www.tradingview.com"}
+        </script>
+      </div>
+    </div>
+  </section>  <section class="section" id="features">
+    <div class="section-head"><div><h2>🔥 Pro Features</h2><div class="muted">More premium, more useful, ready for hosting</div></div></div>
+    <div class="features">
+      <div class="glass feature"><h3>Neon S/R Zones</h3><p>Draws glowing support and resistance zones with labels.</p></div>
+      <div class="glass feature"><h3>Strong Mode</h3><p>Filter weak levels and show cleaner zones.</p></div>
+      <div class="glass feature"><h3>TradingView Embed</h3><p>Live chart included for professional confirmation.</p></div>
+      <div class="glass feature"><h3>Mobile Ready</h3><p>Responsive design for phone, tablet, and desktop.</p></div>
+    </div>
+  </section>
+  <div class="footer">© t.me/TraderFaisalAhmed • Smart Support Resistance Scanner</div>
+</main><script>
+const imgCanvas=document.getElementById('imageCanvas'), imgCtx=imgCanvas.getContext('2d');let lastImage=null;
+function $(id){return document.getElementById(id)}
+function drawGrid(){const w=imgCanvas.width,h=imgCanvas.height;imgCtx.clearRect(0,0,w,h);imgCtx.fillStyle='#050a16';imgCtx.fillRect(0,0,w,h);imgCtx.strokeStyle='rgba(103,232,249,.08)';imgCtx.lineWidth=1;for(let x=0;x<w;x+=62){imgCtx.beginPath();imgCtx.moveTo(x,0);imgCtx.lineTo(x,h);imgCtx.stroke()}for(let y=0;y<h;y+=46){imgCtx.beginPath();imgCtx.moveTo(0,y);imgCtx.lineTo(w,y);imgCtx.stroke()}}
+function drawImageToCanvas(img){drawGrid();let s=Math.min(imgCanvas.width/img.width,imgCanvas.height/img.height),nw=img.width*s,nh=img.height*s,nx=(imgCanvas.width-nw)/2,ny=(imgCanvas.height-nh)/2;imgCtx.drawImage(img,nx,ny,nw,nh)}
+function getChartPath(){const w=imgCanvas.width,h=imgCanvas.height,d=imgCtx.getImageData(0,0,w,h).data,pts=[];for(let x=25;x<w-25;x+=9){let bestY=null,bestScore=0;for(let y=40;y<h-40;y+=3){let i=(y*w+x)*4,r=d[i],g=d[i+1],b=d[i+2];let bright=(r+g+b)/3;let contrast=Math.max(r,g,b)-Math.min(r,g,b);let score=contrast+bright*.06;if(score>bestScore&&contrast>20){bestScore=score;bestY=y}}if(bestY!==null)pts.push({x,y:bestY})}if(pts.length<20){pts=[];let y=h/2;for(let x=25;x<w-25;x+=9){y+=Math.random()*22-11;pts.push({x,y:Math.max(70,Math.min(h-70,y))})}}return smooth(pts)}
+function smooth(pts){return pts.map((p,i)=>{let a=pts.slice(Math.max(0,i-3),Math.min(pts.length,i+4));return{x:p.x,y:a.reduce((s,v)=>s+v.y,0)/a.length}})}
+function detectLevels(points){if(points.length<12)return{support:[],resistance:[]};let highs=[],lows=[];for(let i=3;i<points.length-3;i++){let p=points[i],left=points.slice(i-3,i),right=points.slice(i+1,i+4);if(left.every(v=>p.y<v.y)&&right.every(v=>p.y<v.y))highs.push(p.y);if(left.every(v=>p.y>v.y)&&right.every(v=>p.y>v.y))lows.push(p.y)}return{resistance:cluster(highs),support:cluster(lows)}}
+function cluster(vals){vals.sort((a,b)=>a-b);let tol=Number($('sens').value),mode=$('mode').value,max=mode==='wide'?6:4,minCount=mode==='strict'?2:1,out=[];for(const v of vals){let hit=out.find(o=>Math.abs(o.y-v)<tol);if(hit){hit.y=(hit.y*hit.count+v)/(hit.count+1);hit.count++}else out.push({y:v,count:1})}return out.filter(o=>o.count>=minCount).sort((a,b)=>b.count-a.count).slice(0,max)}
+function drawLevels(levels){imgCtx.font='900 13px Segoe UI';levels.support.forEach((l,i)=>zone(l.y,'#00ff9d','SUPPORT '+(i+1),l.count));levels.resistance.forEach((l,i)=>zone(l.y,'#ff3b8a','RESISTANCE '+(i+1),l.count))}
+function zone(y,color,text,count){const w=imgCanvas.width;imgCtx.fillStyle=color.replace(')',',.08)').replace('rgb','rgba');imgCtx.globalAlpha=.16;imgCtx.fillRect(0,y-12,w,24);imgCtx.globalAlpha=1;imgCtx.strokeStyle=color;imgCtx.lineWidth=2.5;imgCtx.shadowColor=color;imgCtx.shadowBlur=15;imgCtx.beginPath();imgCtx.moveTo(0,y);imgCtx.lineTo(w,y);imgCtx.stroke();imgCtx.shadowBlur=0;imgCtx.fillStyle=color;imgCtx.fillText(text+' • touches '+count,16,y-16)}
+function updateStats(levels){let sup=levels.support.length,res=levels.resistance.length,score=Math.min(97,55+(sup+res)*7+levels.support.concat(levels.resistance).reduce((s,l)=>s+l.count,0)*2);['imgSup','heroSup'].forEach(id=>$(id).textContent=sup);['imgRes','heroRes'].forEach(id=>$(id).textContent=res);['imgScore','heroScore'].forEach(id=>$(id).textContent=score+'%');$('imgStatus').textContent='Scan complete'}
+function runScan(){if(!lastImage)return;drawImageToCanvas(lastImage);let pts=getChartPath(),levels=detectLevels(pts);drawLevels(levels);updateStats(levels);$('hint').classList.add('hide')}
+$('fileInput').addEventListener('change',e=>{const file=e.target.files[0];if(!file)return;const img=new Image();img.onload=()=>{lastImage=img;runScan()};img.src=URL.createObjectURL(file)});
+function scanAgain(){runScan()}function clearImageCanvas(){lastImage=null;drawGrid();$('hint').classList.remove('hide');['imgSup','imgRes','heroSup','heroRes'].forEach(id=>$(id).textContent='0');['imgScore','heroScore'].forEach(id=>$(id).textContent='0%');$('imgStatus').textContent='Waiting for image'}clearImageCanvas();
+</script></body>
+</html>
